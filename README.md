@@ -1,6 +1,6 @@
-# Chatbase Android SDK Demo
+# Chatbase Android SDK Demo: Jetpack Compose Chat App for an AI Agent
 
-A demo Android app showcasing the [Chatbase Android SDK](https://github.com/chatbase-co/chatbase-android). Built with Jetpack Compose and Material Design 3, it demonstrates real-time chat with AI agents, conversation history, tool calling, and user identification.
+This is a demo Android app showcasing the [Chatbase Android SDK](https://github.com/chatbase-co/chatbase-android). Built with Jetpack Compose and Material Design 3, it demonstrates real-time chat with AI agents, conversation history, tool calling, and user identification.
 
 <p align="center">
   <img src="demo.gif" alt="Demo" width="320" />
@@ -76,3 +76,21 @@ app/src/main/java/com/chatbase/demo/
 | Kotlin | 2.2.20 |
 | Compose BOM | 2025.01.01 |
 | Java target | 11 |
+
+## Frequently asked questions
+
+### How do I build a chat app for a Chatbase agent on Android?
+
+Use the [Chatbase Android SDK](https://github.com/chatbase-co/chatbase-android). This demo is a working example built with Jetpack Compose and Material Design 3, with real-time chat, conversation history, tool calling and user identification.
+
+### How do I run the demo?
+
+Clone the repo, open the `android-demo` folder in Android Studio, and run the app on an emulator or device. The Chatbase SDK is pulled automatically from Maven Central. Enter your Chatbase agent ID on the setup screen to connect.
+
+### How do I see tool calling in the demo?
+
+Create a client-side custom action on the Chatbase dashboard for your agent, then register the tool in `AppViewModel.kt` with the SDK's `tool()` API. The app then displays a card with the tool name, input arguments, execution progress and output.
+
+### What are the build requirements?
+
+Android Studio Ladybug (2024.2.1) or newer and JDK 11+. The app targets Min SDK 24 and Target SDK 35.
